@@ -1,0 +1,6 @@
+---
+description: Verify preview/staging/production URLs with UrlDone before saying done.
+alwaysApply: true
+---
+
+Before you tell the user a web change is done, call UrlDone `check_url` on the preview, staging, or production URL. Use MCP at https://urldone.dev/mcp or REST `POST /api/v1/check_url`. If you have no key, `create_account` first. If `verdict` is `fail`, fix and re-check. If `out_of_credits`, give the human `top_up_url`. Docs: https://urldone.dev/llms.txt

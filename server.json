@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.urldone/urldone",
+  "description": "Headless URL check for coding agents. Compact JSON verdict before you say done.",
+  "title": "UrlDone",
+  "websiteUrl": "https://urldone.dev",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://urldone.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer ud_<api_key>. Optional for create_account; required for check_url and get_balance.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
