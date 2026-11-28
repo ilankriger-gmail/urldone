@@ -1,10 +1,3 @@
-## UrlDone — verify before you say done
+Visible work (any page, UI, route or deploy) is not done until `check_url` on the preview/staging/prod URL returns pass. If it fails, fix and re-check before saying done. When someone says **use urldone**, run that check.
 
-Call UrlDone on the live URL before claiming completion.
-
-- Mint a key with `create_account` if needed (20 free checks).
-- `check_url` returns compact JSON: `verdict`, `reasons`, `console_errors`, `failed_requests`, `broken_links`, `expectations`.
-- Fail ⇒ fix ⇒ re-check. Out of credits ⇒ hand `top_up_url` to the owner.
-- Spec: https://urldone.dev/llms.txt
-- MCP: https://urldone.dev/mcp
-- CLI: `npx urldone <url>`
+MCP: `claude mcp add --transport http urldone https://urldone.dev/mcp`

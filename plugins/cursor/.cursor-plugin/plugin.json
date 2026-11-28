@@ -1,0 +1,9 @@
+{
+  "name": "urldone",
+  "version": "0.1.0",
+  "description": "The check your coding agent runs before it says done. MCP + stop hook: use urldone before finishing visible work.",
+  "author": { "name": "UrlDone" },
+  "homepage": "https://urldone.dev/install",
+  "license": "MIT",
+  "keywords": ["mcp", "qa", "screenshot", "vercel-preview"]
+}

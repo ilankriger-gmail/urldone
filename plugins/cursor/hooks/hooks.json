@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterMCPExecution": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/urldone-hook.mjs\" after-tool"
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/urldone-hook.mjs\" after-edit"
+      }
+    ],
+    "stop": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/urldone-hook.mjs\" stop",
+        "loop_limit": 1
+      }
+    ]
+  }
+}
